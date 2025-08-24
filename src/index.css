@@ -1,0 +1,68 @@
+* {
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navlink {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  text-decoration: none;
+  font-size: 20px;
+  color: beige;
+   align-items: center;
+  text-align: center; 
+  
+}
+.container {
+  background: brown;
+  height: auto;
+  width: 100%;
+  height: auto
+}
+.h2 {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 25px;
+  color: beige;
+  
+  align-items: center;
+}
+.cards {
+  display: flex;
+ justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+ 
+}
+.pic  {
+  width: 200px;
+  border-radius: 2px;
+}
+body {
+  background: brown;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.h1 {
+  color: beige;
+  text-align: center;
+  text-shadow:3px 3px 3px black;
+}
+.con {
+  display: flex;
+  gap: 10px;
+  margin-top: 50px;
+
+}
+.btn {
+  width: 200px;
+  height: 30px;
+  margin-top: 5px;
+  background: none;
+  border: 1px rgb(69, 69, 67) solid;
+  border-radius: 2px;
+  align-items: center;
+  text-align: center;
+cursor: pointer;
+}
